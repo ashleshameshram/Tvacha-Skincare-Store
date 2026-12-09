@@ -19,8 +19,8 @@ import MultaniMask from '../assets/MultaniMask.jpeg'
 import TurmericMask from '../assets/TurmericHoneyMask.jpeg'
 import KokumSheaLipBalm from '../assets/KokumSheaLipBalm.jpeg'
 import CherryTintLipBalm from '../assets/CherryTintLipBalm.jpeg'
-import kit1 from '../assets/kit1.jpeg'
-import kit2 from '../assets/kit2.jpeg'
+import kit1 from '../assets/Kit1.jpeg'
+import kit2 from '../assets/Kit2.jpeg'
 
 const products = [
     {
